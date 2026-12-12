@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="900" viewBox="0 0 640 900">
+  <defs>
+    <linearGradient id="surface" x2=".75" y2="1">
+      <stop stop-color="#adcaff"/>
+      <stop offset=".6" stop-color="#4f77d0"/>
+      <stop offset="1" stop-color="#1e3473"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#surface)" d="M0 0h640v900H0z"/>
+  <g fill="none" stroke="#d2e6ff" opacity=".52" transform="rotate(-28 320 404)">
+    <ellipse cx="320" cy="404" rx="250" ry="106"/>
+    <ellipse cx="320" cy="404" rx="250" ry="133"/>
+    <ellipse cx="320" cy="404" rx="250" ry="160"/>
+    <ellipse cx="320" cy="404" rx="250" ry="187"/>
+  </g>
+  <path d="M55 751h530" stroke="#d5e4ff" stroke-opacity=".68"/>
+  <g fill="#f6f9ff" font-family="Arial, sans-serif" font-weight="700">
+    <text x="55" y="814" font-size="30" letter-spacing="4">DESIGN PORTFOLIO</text>
+    <text x="55" y="854" font-size="23" letter-spacing="3">LEAWN</text>
+  </g>
+</svg>

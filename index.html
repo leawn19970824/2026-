@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#13121a">
+<meta name="description" content="李文 leawn 的设计作品集，聚焦 B 端交互设计、AI 产品交互、复杂业务流程与设计系统。">
+<title>李文 leawn · 设计作品集</title>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+<script type="module" src="gradient-ascii.js"></script>
+<script type="module" src="tech-text.js"></script>
+<script type="module" src="specular-button.js"></script>
+<script type="module" src="fold-text.js"></script>
+<script type="module" src="scroll-text.js"></script>
+<script type="module" src="about.js"></script>
+<script type="module" src="light-rays.js"></script>
+<script type="module" src="pointer-trail.js"></script>
+<script type="module" src="curved-loop.js"></script>
+</head>
+<body>
+<canvas class="light-rays__canvas" aria-hidden="true"></canvas>
+<a class="skip" href="#work">跳到精选项目</a>
+<div class="fixed-nav" hidden><div class="frame fixed-nav-inner"></div></div>
+<main>
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <canvas class="gradient-ascii-canvas" aria-hidden="true"></canvas>
+    <div class="frame cover-layout">
+      <h1 id="hero-title"><img src="assets/hero-wordmark.svg" width="524" height="436" alt="李文 leawn · 设计作品集"></h1>
+      <div class="cover-nav-slot">
+        <nav class="cover-nav" aria-label="主导航">
+          <a href="#about" lang="en">ABOUT ME</a>
+          <a href="#work" lang="en">MY PROJECT</a>
+          <a href="#strengths" lang="en">MY STRENGTHS</a>
+          <a href="#contact" lang="en">CONTACT ME</a>
+        </nav>
+      </div>
+      <a class="cover-scroll specular-button" href="#about" aria-label="继续浏览关于我">
+        <img class="cover-scroll-arrow" src="assets/back-arrow.svg" width="18" height="18" alt="">
+      </a>
+    </div>
+  </section>
+
+  <div class="lit-sections">
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="frame compact-section-frame about-frame">
+        <div class="compact-section-head">
+          <h2 id="about-title" lang="en">ABOUT ME ✧<span class="section-title-shine" aria-hidden="true">ABOUT ME ✧</span></h2>
+          <p lang="en">design Portfolio</p>
+        </div>
+        <div class="about-scroll">
+          <div class="about-name">
+            <strong>李文</strong>
+            <span class="about-roles specular-button">
+              <span class="about-roles-summary">5年工作经验、B端UI/UX设计、视觉传达设计</span>
+              <span class="about-roles-rotator" aria-hidden="true">
+                <span>5年工作经验</span>
+                <span>B端UI/UX设计</span>
+                <span>视觉传达设计</span>
+              </span>
+            </span>
+          </div>
+          <div class="about-experience">
+            <article class="about-role">
+              <div class="about-role-heading">
+                <h3>蚂蚁集团信贷事业群<span class="about-company-note">（外包）</span></h3>
+                <p class="about-date"><time datetime="2025-04">2025.04</time>–<time datetime="2026-08">2026.08</time></p>
+                <p class="about-position">资深交互设计师</p>
+              </div>
+              <ol role="list">
+                <li>主导数智画像：标签体系与数据展示逻辑设计，优化数据标注、资质验真核心场景交互，审批效率提升 40%。</li>
+                <li>审批 Agent 交互设计：定义对话流程、意图识别与任务编排的交互逻辑，协同研发完成全链路交付，业务人员可通过对话修改表单逻辑，需求响应与上线周期缩短 90%。</li>
+                <li>Agent 对话设计组件库：参与组件库建设，梳理高频交互模式与视觉规范，沉淀可复用组件资产，提升团队设计效率与产出一致性。</li>
+              </ol>
+            </article>
+            <article class="about-role">
+              <div class="about-role-heading">
+                <h3>深圳市智布互联纺织科技有限公司</h3>
+                <p class="about-date"><time datetime="2021-01">2021.01</time>–<time datetime="2024-12">2024.12</time></p>
+                <p class="about-position">UI 设计师</p>
+              </div>
+              <ol role="list">
+                <li>担任数智中心 UI 设计师一职，负责公司主要项目智布 ERP 的组件更新维护，以及版本迭代更新，使用设计思维参与产品评审，改版产品 UI 交互，荣获业务部门一致好评。</li>
+                <li>负责智布 CRM 小程序主设计，对交互设计、视觉设计负责，带领设计团队完成 1.0–2.0 的更新改版，产品迅速在公司业务部门推广使用。</li>
+              </ol>
+            </article>
+            <article class="about-role">
+              <div class="about-role-heading">
+                <h3>深圳华工数据科技有限公司</h3>
+                <p class="about-date"><time datetime="2020-06">2020.06</time>–<time datetime="2020-12">2020.12</time></p>
+                <p class="about-position">UI 设计师 / 产品经理</p>
+              </div>
+              <ol role="list">
+                <li>负责公司项目的 UI 设计，根据产品要求提出有效的视觉设计方案。</li>
+                <li>负责项目的视觉及交互设计，包括 UI 交互、UI 视觉、运营 Banner 和宣传物料。</li>
+                <li>与产品、销售沟通设计需求，分析市场和用户数据，根据产品特点和用户反馈制定设计方案，提升可用性和体验。</li>
+                <li>结合视觉发展趋势和用户反馈持续优化界面，与团队协作并完成部门安排的其他任务。</li>
+              </ol>
+              <div class="curved-loop">
+                <svg class="curved-loop-svg" viewBox="0 20 1440 50" role="img" aria-label="liwen ✧ About Me ✧ Portfolio ✧">
+                  <defs>
+                    <path id="about-loop-path" d="M-100,40 Q500,40 1540,40" />
+                    <text id="about-loop-text" xml:space="preserve"><textPath href="#about-loop-path">liwen ✧ About Me ✧ Portfolio ✧&#160;liwen ✧ About Me ✧ Portfolio ✧&#160;liwen ✧ About Me ✧ Portfolio ✧&#160;</textPath></text>
+                  </defs>
+                  <text class="curved-loop-measure" aria-hidden="true" xml:space="preserve">liwen ✧ About Me ✧ Portfolio ✧&#160;</text>
+                  <g transform="translate(0 14)">
+                    <use href="#about-loop-text" fill="white" fill-opacity="0.5" />
+                  </g>
+                </svg>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section" id="work" aria-labelledby="work-title">
+      <div class="frame compact-section-frame work-heading">
+        <div class="compact-section-head">
+          <h2 id="work-title" lang="en">MY PROJECT ✧<span class="section-title-shine" aria-hidden="true">MY PROJECT ✧</span></h2>
+          <p lang="en">design Portfolio</p>
+        </div>
+      </div>
+      <div class="frame">
+        <div class="project-track">
+        <div class="project-grid">
+          <article class="project" id="work-agent">
+            <div class="project-visual">
+              <a class="project-cover-frame" href="works/agent.html" aria-label="查看 AI assistant 项目详情">
+                <img class="project-cover" src="assets/project-approval.jpg" width="2880" height="2160" alt="AI 审批助手复盘封面，展示审批工作台的助手界面" decoding="async">
+              </a>
+            </div>
+            <div class="project-info">
+              <h3>01.</h3>
+              <p lang="en">Design multiple rounds of dialogue, task flow, and exception fallback for AI assistants embedded in approval workbenches, and precipitate high-frequency interaction patterns into components.</p>
+            </div>
+          </article>
+          <article class="project" id="work-profile">
+            <div class="project-visual">
+              <a class="project-cover-frame" href="works/profile.html" aria-label="查看 Portrait 2.0 项目详情">
+                <img class="project-cover" src="assets/project-profile.jpg" width="2880" height="2160" alt="数智画像 2.0 重构复盘封面，展示用户画像工作台" decoding="async">
+              </a>
+            </div>
+            <div class="project-info">
+              <h3>02.</h3>
+              <p lang="en">Refactoring tag hierarchy and data display to shorten the operational path for approvers to query, annotate, and verify information</p>
+            </div>
+          </article>
+          <article class="project" id="work-crm">
+            <div class="project-visual">
+              <a class="project-cover-frame" href="works/crm.html" aria-label="查看 Zhibu CRM 项目详情">
+                <img class="project-cover" src="assets/project-crm.jpg" width="2880" height="2160" alt="智布互联 CRM 复盘封面，展示手机端销售看板" decoding="async">
+              </a>
+            </div>
+            <div class="project-info">
+              <h3>03.</h3>
+              <p lang="en">As the main designer of CRM mini program, responsible for research, interaction, and visual design, leading the team to complete the 1.0 to 2.0 revision, and consolidating relevant modules into components.</p>
+            </div>
+          </article>
+          <article class="project" id="work-ip">
+            <div class="project-visual">
+              <a class="project-cover-frame" href="works/ip.html" aria-label="查看 Visual IP 项目详情">
+                <img class="project-cover" src="assets/project-ip.webp" width="2048" height="1536" alt="审小鹰 IP 形象设计封面，展示蓝色机械鹰" decoding="async">
+              </a>
+            </div>
+            <div class="project-info">
+              <h3>04.</h3>
+              <p lang="en">Undertake poster marketing and external publicity design for the business group, complete the approval scenario IP image design and implement it, and unify the brand visual language.</p>
+            </div>
+          </article>
+          <article class="project" id="work-logo">
+            <div class="project-visual">
+              <a class="project-cover-frame" href="works/logo.html" aria-label="查看 logo design 项目详情">
+                <img class="project-cover" src="assets/project-logo.webp" width="2048" height="1536" alt="RISK POLIT 标志设计封面，展示蓝色背景上的 R 与 P 组合标志" decoding="async">
+              </a>
+            </div>
+            <div class="project-info">
+              <h3>05.</h3>
+              <p lang="en">The logo is based on the initials R and P, and is constructed into a compact joint shape through strokes, conveying the overall financial risk control temperament of "identifying risks and holding the bottom line".</p>
+            </div>
+          </article>
+          <nav class="project-nav" aria-label="精选项目导航" hidden>
+            <a href="#work-agent" lang="en"><span>AI assistant</span></a>
+            <a href="#work-profile" lang="en"><span>Portrait 2.0</span></a>
+            <a href="#work-crm" lang="en"><span>Zhibu CRM</span></a>
+            <a href="#work-ip" lang="en"><span>Visual IP</span></a>
+            <a href="#work-logo" lang="en"><span>logo design</span></a>
+          </nav>
+        </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="strengths section" id="strengths" aria-labelledby="strengths-title">
+    <div class="frame compact-section-frame">
+      <div class="compact-section-head">
+        <h2 id="strengths-title" lang="en">MY STRENGTHS ✧<span class="section-title-shine" aria-hidden="true">MY STRENGTHS ✧</span></h2>
+        <p lang="en">design Portfolio</p>
+      </div>
+      <ol class="strength-list" role="list">
+        <li class="strength-row">
+          <span class="strength-index" aria-hidden="true">01</span>
+          <h3>梳理复杂业务流程</h3>
+          <p>先理清角色、信息和决策点，再定位卡住的步骤。信贷画像改版中，我用这个方法梳理标注和验真路径。</p>
+        </li>
+        <li class="strength-row">
+          <span class="strength-index" aria-hidden="true">02</span>
+          <h3>设计 AI 对话交互</h3>
+          <p>把业务意图转成可执行任务，设计多轮对话和异常兜底，并和研发一起跟进交付。</p>
+        </li>
+        <li class="strength-row">
+          <span class="strength-index" aria-hidden="true">03</span>
+          <h3>沉淀设计系统</h3>
+          <p>把重复出现的模式做成规范和组件，在 ERP 与 Agent 对话场景中支持团队复用和迭代。</p>
+        </li>
+        <li class="strength-row">
+          <span class="strength-index" aria-hidden="true">04</span>
+          <h3>设计评审与协作机制</h3>
+          <p>建立评审清单和走查流程，拉齐产品、研发、测试的验收标准，减少返工并提升交付质量。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+</main>
+<footer class="contact section" id="contact" aria-labelledby="contact-title">
+  <div class="frame contact-frame">
+    <div class="contact-intro">
+      <div>
+        <h2 id="contact-title">Hey，你好。<span class="section-title-shine" aria-hidden="true">Hey，你好。</span></h2>
+        <p class="contact-kicker">很高兴，你看到了这里</p>
+        <p class="contact-statement">设计之外，<br>也一直在 <span class="contact-keyword">
+          <span class="fold-readable">探索AIGC与新技术、记录日常、探索感兴趣的一切、学习新事物</span>
+          <span class="contact-keyword-phrases" aria-hidden="true">
+            <span>探索AIGC与新技术</span>
+            <span>记录日常</span>
+            <span>探索感兴趣的一切</span>
+            <span>学习新事物</span>
+          </span>
+        </span></p>
+        <p class="contact-invitation">关于项目合作、工作机会，或一个新的想法<br>选择一种方式，开启下一次交流</p>
+      </div>
+      <a class="contact-work-link" href="#work"><span lang="en">SELECTED WORK</span>先访问作品集</a>
+    </div>
+
+    <div class="contact-options">
+      <section class="contact-option" aria-labelledby="contact-email-title">
+        <p class="contact-option-label">01 · EMAIL / 邮箱</p>
+        <h3 id="contact-email-title">聊聊工作与合作</h3>
+        <a class="contact-detail" id="contact-email" href="mailto:1570340161@qq.com">1570340161@qq.com</a>
+        <div class="contact-actions">
+          <a href="mailto:1570340161@qq.com">发送邮件</a>
+          <button type="button" class="contact-copy" data-copy="contact-email" data-copy-label="邮箱" hidden>复制邮箱</button>
+          <span class="contact-copy-status" role="status"></span>
+        </div>
+      </section>
+      <section class="contact-option" aria-labelledby="contact-phone-title">
+        <p class="contact-option-label">02 · PHONE / 电话</p>
+        <h3 id="contact-phone-title">从一句你好开始</h3>
+        <a class="contact-detail" href="tel:+8616638124637">166 3812 4637</a>
+        <div class="contact-actions"><a href="tel:+8616638124637">拨打电话</a></div>
+      </section>
+      <section class="contact-option" aria-labelledby="contact-wechat-title">
+        <p class="contact-option-label">03.WeChat/微信</p>
+        <h3 id="contact-wechat-title">这是我的微信</h3>
+        <p class="contact-detail" id="contact-wechat">Lea_Wn</p>
+        <div class="contact-actions">
+          <button type="button" class="contact-copy" data-copy="contact-wechat" data-copy-label="微信号" hidden>复制微信号</button>
+          <span class="contact-copy-status" role="status"></span>
+        </div>
+      </section>
+    </div>
+    <div class="footer-bottom"><span>李文 · leawn</span><a href="#home">返回顶部</a></div>
+  </div>
+</footer>
+<div class="viewport-bottom-blur" aria-hidden="true">
+  <svg width="0" height="0" focusable="false">
+    <defs>
+      <filter id="bottom-glass-refraction" x="-5%" y="-20%" width="110%" height="140%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency=".009 .028" numOctaves="1" seed="12" result="glass" />
+        <feDisplacementMap in="SourceGraphic" in2="glass" scale="16" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+  <span class="viewport-bottom-refraction"></span>
+</div>
+
+<dialog id="case-dialog" aria-labelledby="case-title">
+  <div class="dialog-inner">
+    <div class="dialog-top"><span>精选项目</span><form method="dialog"><button class="close-case" aria-label="关闭案例" autofocus>×</button></form></div>
+    <h2 id="case-title"></h2>
+    <div id="case-body"></div>
+  </div>
+</dialog>
+<template id="case-agent">
+  <section><h3>业务背景</h3><p>审批人员处理一笔信贷业务时，需要在多个系统里查找资料、比对信息和核验风险信号。项目在审批工作台内引入 AI 助手，协助审批人员完成高频查询和信息整理。</p></section>
+  <section><h3>我的贡献</h3><p>我负责梳理对话流程，定义用户意图与后续任务之间的对应关系，并设计多轮对话和异常兜底。针对表单变更场景，我和研发一起交付了让业务人员通过对话修改表单逻辑的能力。我也参与对话组件库建设，把高频交互模式和视觉规范整理成可复用的组件。</p></section>
+  <section><h3>上线结果</h3><p>助手上线后承接了审批场景中的高频咨询与辅助决策需求，缩短了单笔审批的辅助响应时间。对话方案也沉淀为后续智能助手项目可沿用的交互规范。</p></section>
+</template>
+<template id="case-profile">
+  <section><h3>业务背景</h3><p>随着审批任务增加，原有画像模块的标签层级、页面布局和交互逻辑给审批人员查找信息、标注数据和核验资质带来了额外操作。</p></section>
+  <section><h3>我的贡献</h3><p>我主导画像标签体系和数据展示逻辑的重构，重点调整数据标注和资质验真的操作路径，并统一画像信息的展示规范。</p></section>
+  <section><h3>上线结果</h3><p>改版后，审批人员查找和标注信息的路径更短，标签层级和数据展示也更清晰。统一后的规范成为后续画像类需求的设计基线。</p></section>
+</template>
+<template id="case-crm">
+  <section><h3>项目背景</h3><p>智布 CRM 小程序从 1.0 迭代到 2.0。</p></section>
+  <section><h3>我的贡献</h3><p>担任主设计，负责调研、交互和视觉，带领设计团队完成版本改版。</p></section>
+  <section><h3>设计沉淀</h3><p>将相关模块整理为可复用的设计组件。</p></section>
+</template>
+<template id="case-ip">
+  <section><h3>品牌视觉</h3><p>承接事业群海报营销与对外宣传设计，统一品牌视觉语言。</p></section>
+  <section><h3>IP 形象设计</h3><p>完成审批场景的 IP 形象设计，并推动落地应用。</p></section>
+</template>
+</body>
+</html>
